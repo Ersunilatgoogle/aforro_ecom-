@@ -1,0 +1,10 @@
+from django.apps import AppConfig
+
+
+class StoresConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField' #BigAutoField for default integer PK
+    name = 'apps.stores'
+    label = 'stores'
+
+
+
